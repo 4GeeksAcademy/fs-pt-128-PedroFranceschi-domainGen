@@ -15,12 +15,18 @@ window.onload = function () {
   let domain = ['.com', '.net', '.us', '.io']
 
   for (let i = 0; i < pronoun.length; i++){
+    // Yassine recomendo colocar espacios entre cada for-loop para mejor visivilidad
     for (let j = 0; j<adj.length; j++){
+
       for (let k = 0; k < noun.length; k++){
+
         for (let a = 0; a < domain.length; a++){
+
           console.log( pronoun[i] + adj[j] + noun[k] + domain[a])
         }
+
       }
+
     }
   }
 
